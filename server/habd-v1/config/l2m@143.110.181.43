@@ -1,0 +1,20 @@
+{
+"COMMENT": "HABD DLM Configuration file",
+"VERSION" : "0.1.0",
+"DPU_ID": "DPU_01",
+"DPU_LOCATION": "DPU-LC15",
+"DATABASE" : {
+	"PROVIDER":"postgres",
+	"USER":"l2m",
+	"PASSWORD":"l2m@11sc",
+	"HOST":"127.0.0.1",
+	"DB_NAME":"habd"
+	},
+
+"LOCAL_MQTT_BROKER" : {
+        "BROKER_IP_ADDRESS" : "127.0.0.1",
+        "USERNAME" : "",
+        "PASSWORD" : "",
+        "PORT": 1883
+	}
+}

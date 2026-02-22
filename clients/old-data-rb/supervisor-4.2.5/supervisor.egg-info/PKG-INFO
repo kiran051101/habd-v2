@@ -1,0 +1,33 @@
+Metadata-Version: 2.1
+Name: supervisor
+Version: 4.2.5
+Summary: A system for controlling process state under UNIX
+Home-page: http://supervisord.org/
+Author: Chris McDonough
+Author-email: chrism@plope.com
+License: BSD-derived (http://www.repoze.org/LICENSE.txt)
+Description: Supervisor is a client/server system that allows its users to
+        control a number of processes on UNIX-like operating systems. 
+        
+        
+Platform: UNKNOWN
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Environment :: No Input/Output (Daemon)
+Classifier: Intended Audience :: System Administrators
+Classifier: Natural Language :: English
+Classifier: Operating System :: POSIX
+Classifier: Topic :: System :: Boot
+Classifier: Topic :: System :: Monitoring
+Classifier: Topic :: System :: Systems Administration
+Classifier: Programming Language :: Python
+Classifier: Programming Language :: Python :: 2
+Classifier: Programming Language :: Python :: 2.7
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.4
+Classifier: Programming Language :: Python :: 3.5
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Provides-Extra: testing

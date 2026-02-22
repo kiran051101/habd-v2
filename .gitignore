@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+log/
+*.log
+
+# Archives
+*.tar
+*.tar.gz
+*.xz
+*.zip
+
+# Runtime data
+inpcsv_folder/
+outcsv_folder/
+
+# OS
+.DS_Store
